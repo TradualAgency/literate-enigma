@@ -5,6 +5,11 @@ export default function Home() {
         <h1 className="text-3xl font-bold leading-tight tracking-tight text-zinc-800 dark:text-zinc-50 md:text-5xl">
           Hello world
         </h1>
+        <h2>
+          <code className="bg-white text-zinc-800 dark:text-zinc-50">
+            Hello world
+          </code>
+        </h2>
       </main>
     </div>
   );
